@@ -4,10 +4,11 @@ android-cacheFix-plugin = "3.0.3"
 android-plugin = "9.5.3"
 
 android-sdk-compile = "37"
+android-sdk-compileMinor = "1"
 android-sdk-min = "23"
 android-sdk-target = "37"
 
-compose = "1.12.1"
+compose = "1.13.1"
 
 conventions = "0.0.106"
 
